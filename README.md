@@ -4,6 +4,25 @@
 
 ---
 
+## Disclaimer
+
+**This is a tongue-in-cheek educational project.** It was created as an experiment to see what Claude Code could autonomously generate when given Ethan Mollick's "$1000/month passive income" prompt.
+
+This project is **NOT intended for actual commercial deployment**. Please do not deploy this to Gumroad or Netlify expecting to make profits. The templates are auto-generated with simple designs and likely contain formatting errors.
+
+**What this project IS:**
+- A demonstration of AI-assisted product development
+- An educational example of what autonomous AI can build
+- A conversation starter about AI capabilities and limitations
+- Open source for learning and experimentation
+
+**What this project is NOT:**
+- A legitimate business opportunity
+- Production-ready software
+- Professional-quality templates
+
+---
+
 ## Acknowledgements
 
 This project was inspired by **Ethan Mollick's "make me $1000 a month" prompt** from his article:
