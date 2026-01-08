@@ -1,0 +1,44 @@
+{
+    "site": {
+        "name": "LifeOrgBundle",
+        "title": "Ultimate Life Organization Bundle",
+        "description": "545+ Premium Printable Templates for Life Organization",
+        "url": "https://lifeorgbundle.netlify.app",
+        "author": "LifeOrgBundle Team"
+    },
+    "product": {
+        "name": "Ultimate Life Organization Bundle",
+        "price": 39,
+        "currency": "USD",
+        "templateCount": 545,
+        "categoryCount": 20
+    },
+    "gumroad": {
+        "productId": "YOUR_GUMROAD_PRODUCT_ID",
+        "instructions": [
+            "1. Go to https://gumroad.com and create a free account",
+            "2. Click 'New Product' and select 'Digital Product'",
+            "3. Upload the products.zip file from the startup folder",
+            "4. Set the price to $39",
+            "5. Publish the product",
+            "6. Copy the product ID from the URL (the part after /l/)",
+            "7. Replace YOUR_GUMROAD_PRODUCT_ID in this file",
+            "8. Update js/checkout.js with the same product ID",
+            "9. Re-run deploy.bat to update the site"
+        ]
+    },
+    "deploy": {
+        "platform": "netlify",
+        "siteId": "",
+        "buildCommand": "",
+        "publishDir": "website"
+    },
+    "analytics": {
+        "enabled": false,
+        "googleAnalyticsId": ""
+    },
+    "contact": {
+        "email": "support@lifeorgbundle.com",
+        "responseTime": "24-48 hours"
+    }
+}

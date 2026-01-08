@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse all 545+ printable templates in our Ultimate Life Organization Bundle. Filter by category and preview before you buy.">
+    <title>Browse Templates | Ultimate Life Organization Bundle</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="icon" type="image/png" href="images/icons/favicon.png">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="navbar-brand">Life<span>Org</span>Bundle</a>
+            <button class="navbar-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="navbar-menu">
+                <a href="index.html">Home</a>
+                <a href="preview.html" class="active">Browse Templates</a>
+                <a href="about.html">About</a>
+                <a href="faq.html">FAQ</a>
+                <a href="index.html#pricing" class="navbar-cta">Get Bundle - $39</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="hero" style="padding: 140px 0 60px;">
+        <div class="container">
+            <h1>Browse All 545+ Templates</h1>
+            <p>Preview every template category before you buy. Click any card to see examples.</p>
+        </div>
+    </section>
+
+    <!-- Search and Filter -->
+    <section class="section" style="padding-top: 40px;">
+        <div class="container">
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search templates (e.g., 'budget', 'weekly', 'fitness')...">
+                <button type="button" onclick="searchTemplates()">&#128269;</button>
+            </div>
+
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-filter="all">All Categories</button>
+                <button class="filter-btn" data-filter="planners">Planners</button>
+                <button class="filter-btn" data-filter="trackers">Trackers</button>
+                <button class="filter-btn" data-filter="finance">Finance</button>
+                <button class="filter-btn" data-filter="health">Health & Wellness</button>
+                <button class="filter-btn" data-filter="home">Home & Family</button>
+            </div>
+
+            <!-- Category Grid -->
+            <div class="gallery-grid" id="template-gallery">
+                <!-- Daily Planners -->
+                <div class="gallery-item" data-category="planners" data-keywords="daily planner schedule hourly time block productivity morning routine">
+                    <img src="images/previews/daily-planners-preview.png" alt="Daily Planners">
+                    <div class="gallery-item-info">
+                        <h5>Daily Planners</h5>
+                        <p>30+ templates for hourly schedules, time-blocking, priority lists, and daily reflection.</p>
+                        <span class="badge badge-accent">30+ Templates</span>
+                    </div>
+                </div>
+
+                <!-- Weekly Planners -->
+                <div class="gallery-item" data-category="planners" data-keywords="weekly planner week overview goals priorities spread">
+                    <img src="images/previews/weekly-planners-preview.png" alt="Weekly Planners">
+                    <div class="gallery-item-info">
+                        <h5>Weekly Planners</h5>
+                        <p>30+ templates for week-at-a-glance views, goal tracking, and weekly reviews.</p>
+                        <span class="badge badge-accent">30+ Templates</span>
+                    </div>
+                </div>
+
+                <!-- Monthly Planners -->
+                <div class="gallery-item" data-category="planners" data-keywords="monthly planner calendar month overview goals">
+                    <img src="images/previews/monthly-planners-preview.png" alt="Monthly Planners">
+                    <div class="gallery-item-info">
+                        <h5>Monthly Planners</h5>
+                        <p>25+ templates for monthly calendars, goal setting, and big-picture planning.</p>
+                        <span class="badge badge-accent">25+ Templates</span>
+                    </div>
+                </div>
+
+                <!-- Yearly Planners -->
+                <div class="gallery-item" data-category="planners" data-keywords="yearly annual planner year at a glance goals quarters">
+                    <img src="images/previews/yearly-planners-preview.png" alt="Yearly Planners">
+                    <div class="gallery-item-info">
+                        <h5>Yearly Planners</h5>
+                        <p>15+ templates for annual goals, quarterly reviews, and year-at-a-glance views.</p>
+                        <span class="badge badge-accent">15+ Templates</span>
+                    </div>
+                </div>
+
+                <!-- Budget Trackers -->
+                <div class="gallery-item" data-category="finance trackers" data-keywords="budget money finance expense income spending savings tracker">
+                    <img src="images/previews/budget-trackers-preview.png" alt="Budget Trackers">
+                    <div class="gallery-item-info">
+                        <h5>Budget Trackers</h5>
+                        <p>40+ templates for monthly budgets, expense logs, and zero-based budgeting.</p>
+                        <span class="badge badge-accent">40+ Templates</span>
+                    </div>
+                </div>
+
+                <!-- Bill Trackers -->
+                <div class="gallery-item" data-category="finance trackers" data-keywords="bill payment due date utilities subscription tracker">
+                    <img src="images/previews/bill-trackers-preview.png" alt="Bill Trackers">
+                    <div class="gallery-item-info">
+                        <h5>Bill Trackers</h5>
+                        <p>20+ templates for tracking bill due dates, payments, and subscriptions.</p>
+                        <span class="badge badge-accent">20+ Templates</span>
+                    </div>
+                </div>
+
+                <!-- Savings Challenges -->
+                <div class="gallery-item" data-category="finance trackers" data-keywords="savings challenge 52 week money goal piggy bank fund">
+                    <img src="images/previews/savings-challenges-preview.png" alt="Savings Challenges">
+                    <div class="gallery-item-info">
+                        <h5>Savings Challenges</h5>
+                        <p>25+ templates for 52-week savings, emergency funds, and vacation savings.</p>
+                        <span class="badge badge-accent">25+ Templates</span>
+                    </div>
+                </div>
+
+                <!-- Meal Planners -->
+                <div class="gallery-item" data-category="health home" data-keywords="meal planner food grocery shopping list recipe menu dinner breakfast lunch">
+                    <img src="images/previews/meal-planners-preview.png" alt="Meal Planners">
+                    <div class="gallery-item-info">
+                        <h5>Meal Planners</h5>
+                        <p>35+ templates for weekly menus, grocery lists, and recipe organization.</p>
+                        <span class="badge badge-accent">35+ Templates</span>
+                    </div>
+                </div>
+
+                <!-- Fitness Trackers -->
+                <div class="gallery-item" data-category="health trackers" data-keywords="fitness workout exercise gym weight running cardio strength training">
+                    <img src="images/previews/fitness-trackers-preview.png" alt="Fitness Trackers">
+                    <div class="gallery-item-info">
+                        <h5>Fitness Trackers</h5>
+                        <p>30+ templates for workout logs, weight tracking, and fitness goals.</p>
+                        <span class="badge badge-accent">30+ Templates</span>
+                    </div>
+                </div>
+
+                <!-- Habit Trackers -->
+                <div class="gallery-item" data-category="health trackers" data-keywords="habit tracker routine morning evening daily weekly monthly streak">
+                    <img src="images/previews/habit-trackers-preview.png" alt="Habit Trackers">
+                    <div class="gallery-item-info">
+                        <h5>Habit Trackers</h5>
+                        <p>40+ templates for building habits, tracking streaks, and daily routines.</p>
+                        <span class="badge badge-accent">40+ Templates</span>
+                    </div>
+                </div>
+
+                <!-- Goal Setting -->
+                <div class="gallery-item" data-category="planners" data-keywords="goal setting smart vision board dream action plan milestone">
+                    <img src="images/previews/goal-setting-preview.png" alt="Goal Setting">
+                    <div class="gallery-item-info">
+                        <h5>Goal Setting</h5>
+                        <p>35+ templates for SMART goals, vision boards, and action planning.</p>
+                        <span class="badge badge-accent">35+ Templates</span>
+                    </div>
+                </div>
+
+                <!-- To-Do Lists -->
+                <div class="gallery-item" data-category="planners" data-keywords="todo list tasks checklist priority brain dump errands">
+                    <img src="images/previews/todo-lists-preview.png" alt="To-Do Lists">
+                    <div class="gallery-item-info">
+                        <h5>To-Do Lists</h5>
+                        <p>25+ templates for daily tasks, priority lists, and brain dumps.</p>
+                        <span class="badge badge-accent">25+ Templates</span>
+                    </div>
+                </div>
+
+                <!-- Cleaning Schedules -->
+                <div class="gallery-item" data-category="home" data-keywords="cleaning schedule house chores daily weekly monthly deep clean">
+                    <img src="images/previews/cleaning-schedules-preview.png" alt="Cleaning Schedules">
+                    <div class="gallery-item-info">
+                        <h5>Cleaning Schedules</h5>
+                        <p>30+ templates for daily, weekly, and deep cleaning routines.</p>
+                        <span class="badge badge-accent">30+ Templates</span>
+                    </div>
+                </div>
+
+                <!-- Home Management -->
+                <div class="gallery-item" data-category="home" data-keywords="home management maintenance inventory contacts warranty appliance">
+                    <img src="images/previews/home-management-preview.png" alt="Home Management">
+                    <div class="gallery-item-info">
+                        <h5>Home Management</h5>
+                        <p>25+ templates for home maintenance, inventories, and organization.</p>
+                        <span class="badge badge-accent">25+ Templates</span>
+                    </div>
+                </div>
+
+                <!-- Travel Planners -->
+                <div class="gallery-item" data-category="planners" data-keywords="travel vacation trip packing list itinerary hotel flight">
+                    <img src="images/previews/travel-planners-preview.png" alt="Travel Planners">
+                    <div class="gallery-item-info">
+                        <h5>Travel Planners</h5>
+                        <p>20+ templates for packing lists, itineraries, and trip budgets.</p>
+                        <span class="badge badge-accent">20+ Templates</span>
+                    </div>
+                </div>
+
+                <!-- Self-Care -->
+                <div class="gallery-item" data-category="health" data-keywords="self care wellness mental health mood gratitude journal meditation">
+                    <img src="images/previews/self-care-preview.png" alt="Self-Care">
+                    <div class="gallery-item-info">
+                        <h5>Self-Care</h5>
+                        <p>25+ templates for mood tracking, gratitude journals, and wellness.</p>
+                        <span class="badge badge-accent">25+ Templates</span>
+                    </div>
+                </div>
+
+                <!-- Reading Logs -->
+                <div class="gallery-item" data-category="trackers" data-keywords="reading log book tracker library list review notes quotes">
+                    <img src="images/previews/reading-logs-preview.png" alt="Reading Logs">
+                    <div class="gallery-item-info">
+                        <h5>Reading Logs</h5>
+                        <p>15+ templates for book tracking, reading challenges, and reviews.</p>
+                        <span class="badge badge-accent">15+ Templates</span>
+                    </div>
+                </div>
+
+                <!-- Project Planners -->
+                <div class="gallery-item" data-category="planners" data-keywords="project planner timeline gantt milestone task breakdown">
+                    <img src="images/previews/project-planners-preview.png" alt="Project Planners">
+                    <div class="gallery-item-info">
+                        <h5>Project Planners</h5>
+                        <p>25+ templates for project timelines, task breakdowns, and milestones.</p>
+                        <span class="badge badge-accent">25+ Templates</span>
+                    </div>
+                </div>
+
+                <!-- Student Planners -->
+                <div class="gallery-item" data-category="planners" data-keywords="student school college university class assignment exam study notes">
+                    <img src="images/previews/student-planners-preview.png" alt="Student Planners">
+                    <div class="gallery-item-info">
+                        <h5>Student Planners</h5>
+                        <p>30+ templates for class schedules, assignments, and study planning.</p>
+                        <span class="badge badge-accent">30+ Templates</span>
+                    </div>
+                </div>
+
+                <!-- Family Organizers -->
+                <div class="gallery-item" data-category="home" data-keywords="family organizer calendar chores kids activities medical emergency">
+                    <img src="images/previews/family-organizers-preview.png" alt="Family Organizers">
+                    <div class="gallery-item-info">
+                        <h5>Family Organizers</h5>
+                        <p>25+ templates for family calendars, chore charts, and kid activities.</p>
+                        <span class="badge badge-accent">25+ Templates</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- No Results Message -->
+            <div id="no-results" class="text-center" style="display: none; padding: 60px 0;">
+                <h3>No templates found</h3>
+                <p>Try a different search term or clear your filters.</p>
+                <button class="btn btn-secondary" onclick="clearSearch()">Clear Search</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Love What You See?</h2>
+            <p>Get instant access to all 545+ templates for just $39.</p>
+            <a href="index.html#pricing" class="btn btn-secondary btn-lg">Get the Complete Bundle &rarr;</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-brand">Life<span>Org</span>Bundle</div>
+                    <p class="footer-description">Helping you organize every aspect of your life with beautiful, practical printable templates.</p>
+                </div>
+                <div>
+                    <h6>Quick Links</h6>
+                    <div class="footer-links">
+                        <a href="index.html">Home</a>
+                        <a href="preview.html">Browse Templates</a>
+                        <a href="about.html">About Us</a>
+                        <a href="faq.html">FAQ</a>
+                    </div>
+                </div>
+                <div>
+                    <h6>Categories</h6>
+                    <div class="footer-links">
+                        <a href="#daily">Daily Planners</a>
+                        <a href="#budget">Budget Trackers</a>
+                        <a href="#habit">Habit Trackers</a>
+                        <a href="#meal">Meal Planners</a>
+                    </div>
+                </div>
+                <div>
+                    <h6>Support</h6>
+                    <div class="footer-links">
+                        <a href="contact.html">Contact Us</a>
+                        <a href="faq.html">Help Center</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 LifeOrgBundle. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-content">
+            <button class="lightbox-close" onclick="closeLightbox()">&times;</button>
+            <img src="" alt="Preview" id="lightbox-image">
+            <div class="text-center mt-3">
+                <a href="index.html#pricing" class="btn btn-primary">Get This Template &rarr;</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="js/gallery.js"></script>
+    <script src="js/search.js"></script>
+</body>
+</html>

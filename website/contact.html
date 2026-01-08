@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact the LifeOrgBundle team. We're here to help with any questions about your purchase or our templates.">
+    <title>Contact Us | Ultimate Life Organization Bundle</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="icon" type="image/png" href="images/icons/favicon.png">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="navbar-brand">Life<span>Org</span>Bundle</a>
+            <button class="navbar-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="navbar-menu">
+                <a href="index.html">Home</a>
+                <a href="preview.html">Browse Templates</a>
+                <a href="about.html">About</a>
+                <a href="faq.html">FAQ</a>
+                <a href="index.html#pricing" class="navbar-cta">Get Bundle - $39</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="hero" style="padding: 140px 0 60px;">
+        <div class="container">
+            <h1>Get in Touch</h1>
+            <p>Have a question, feedback, or need help? We'd love to hear from you.</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Contact Form -->
+                <div>
+                    <h3 class="mb-4">Send Us a Message</h3>
+                    <form id="contact-form" onsubmit="handleContactSubmit(event)">
+                        <div class="form-group">
+                            <label for="name">Your Name *</label>
+                            <input type="text" id="name" name="name" class="form-control" required placeholder="John Doe">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" class="form-control" required placeholder="john@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="order">Order Number (if applicable)</label>
+                            <input type="text" id="order" name="order" class="form-control" placeholder="e.g., GUMROAD-12345">
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject *</label>
+                            <select id="subject" name="subject" class="form-control" required>
+                                <option value="">Select a topic...</option>
+                                <option value="pre-sale">Pre-Sale Question</option>
+                                <option value="download">Download Issue</option>
+                                <option value="refund">Refund Request</option>
+                                <option value="feedback">Feedback/Suggestion</option>
+                                <option value="commercial">Commercial Licensing</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message *</label>
+                            <textarea id="message" name="message" class="form-control" required placeholder="Tell us how we can help..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-lg">Send Message &rarr;</button>
+                    </form>
+
+                    <!-- Success Message (hidden by default) -->
+                    <div id="contact-success" style="display: none;" class="mt-4">
+                        <div style="background: var(--success); color: white; padding: 20px; border-radius: var(--radius); text-align: center;">
+                            <h4 style="color: white; margin-bottom: 10px;">&#10003; Message Sent!</h4>
+                            <p style="margin-bottom: 0;">Thank you for reaching out. We'll get back to you within 24-48 hours.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="contact-info">
+                    <h3>Other Ways to Reach Us</h3>
+
+                    <div class="contact-info-item">
+                        <div class="contact-info-icon">&#9993;</div>
+                        <div class="contact-info-text">
+                            <h5>Email</h5>
+                            <p>support@lifeorgbundle.com</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <div class="contact-info-icon">&#128337;</div>
+                        <div class="contact-info-text">
+                            <h5>Response Time</h5>
+                            <p>We typically respond within 24-48 hours during business days (Mon-Fri).</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <div class="contact-info-icon">&#128218;</div>
+                        <div class="contact-info-text">
+                            <h5>Help Center</h5>
+                            <p>Check our <a href="faq.html">FAQ page</a> for quick answers to common questions.</p>
+                        </div>
+                    </div>
+
+                    <hr style="margin: 30px 0; border: none; border-top: 1px solid var(--gray-300);">
+
+                    <h4>Before You Contact Us</h4>
+                    <p>Please check these common solutions:</p>
+                    <ul style="padding-left: 20px; color: var(--gray-600);">
+                        <li style="margin-bottom: 10px; list-style: disc;">
+                            <strong>Can't find download?</strong> Check your spam folder for an email from Gumroad.
+                        </li>
+                        <li style="margin-bottom: 10px; list-style: disc;">
+                            <strong>ZIP won't open?</strong> Try using 7-Zip (Windows) or The Unarchiver (Mac).
+                        </li>
+                        <li style="margin-bottom: 10px; list-style: disc;">
+                            <strong>Print quality issues?</strong> Make sure you're printing at "Actual Size" not "Fit to Page."
+                        </li>
+                        <li style="list-style: disc;">
+                            <strong>Need a refund?</strong> Include your order number for faster processing.
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-brand">Life<span>Org</span>Bundle</div>
+                    <p class="footer-description">Helping you organize every aspect of your life with beautiful, practical printable templates.</p>
+                </div>
+                <div>
+                    <h6>Quick Links</h6>
+                    <div class="footer-links">
+                        <a href="index.html">Home</a>
+                        <a href="preview.html">Browse Templates</a>
+                        <a href="about.html">About Us</a>
+                        <a href="faq.html">FAQ</a>
+                    </div>
+                </div>
+                <div>
+                    <h6>Support</h6>
+                    <div class="footer-links">
+                        <a href="contact.html">Contact Us</a>
+                        <a href="faq.html">Help Center</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 LifeOrgBundle. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        function handleContactSubmit(event) {
+            event.preventDefault();
+
+            // In a real implementation, this would send the form data to a server
+            // For now, we'll just show the success message
+
+            document.getElementById('contact-form').style.display = 'none';
+            document.getElementById('contact-success').style.display = 'block';
+
+            // Scroll to success message
+            document.getElementById('contact-success').scrollIntoView({ behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>
